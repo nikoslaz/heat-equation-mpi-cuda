@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22)
 project(heat2d
   VERSION 1.0.0
   DESCRIPTION "2D heat equation solver: MPI on CPUs, CUDA on one GPU, MPI + CUDA on several GPUs"
-  HOMEPAGE_URL "https://github.com/nikoslaz/heat-equation-mpi"
+  HOMEPAGE_URL "https://github.com/nikoslaz/heat-equation-mpi-cuda"
   LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)

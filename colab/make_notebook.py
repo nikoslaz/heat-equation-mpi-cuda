@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/nikoslaz/heat-equation-mpi.git"
+REPO = "https://github.com/nikoslaz/heat-equation-mpi-cuda.git"
 
 
 def lines(text):
@@ -29,7 +29,7 @@ cells = [
     markdown("""
 # 2D heat equation on a GPU
 
-This notebook builds [heat-equation-mpi](https://github.com/nikoslaz/heat-equation-mpi) on a free Colab GPU,
+This notebook builds [heat-equation-mpi-cuda](https://github.com/nikoslaz/heat-equation-mpi-cuda) on a free Colab GPU,
 runs its tests, benchmarks the CUDA kernels and draws the charts. It takes about five minutes.
 
 1. **Runtime → Change runtime type → T4 GPU** (any NVIDIA GPU works).

@@ -1,7 +1,7 @@
 # Parallel 2D Heat Equation: MPI, CUDA and MPI + CUDA
 
-[![CI](https://github.com/nikoslaz/heat-equation-mpi/actions/workflows/ci.yml/badge.svg)](https://github.com/nikoslaz/heat-equation-mpi/actions/workflows/ci.yml)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nikoslaz/heat-equation-mpi/blob/main/colab/heat_cuda.ipynb)
+[![CI](https://github.com/nikoslaz/heat-equation-mpi-cuda/actions/workflows/ci.yml/badge.svg)](https://github.com/nikoslaz/heat-equation-mpi-cuda/actions/workflows/ci.yml)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nikoslaz/heat-equation-mpi-cuda/blob/main/colab/heat_cuda.ipynb)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -42,8 +42,8 @@ allow. [Measurements and analysis](docs/performance.md), including why it does n
 You need a C++17 compiler, CMake 3.22+ and MPI (`brew install open-mpi`, or `apt install libopenmpi-dev openmpi-bin`).
 
 ```bash
-git clone https://github.com/nikoslaz/heat-equation-mpi.git
-cd heat-equation-mpi
+git clone https://github.com/nikoslaz/heat-equation-mpi-cuda.git
+cd heat-equation-mpi-cuda
 cmake --preset release
 cmake --build --preset release -j
 mpirun -np 4 build/release/heat 1000 256 --verify
